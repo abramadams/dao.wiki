@@ -33,7 +33,7 @@ providing optional "onFinish" callbacks functions, transaction logging (for cust
 The second part, NORM (Norm.cfc) adds a layer of ORM type functionality, plus a whole lot more.
 
 # Installation
-**https://github.com/abramadams/dao/wiki/Installation**
+**https://github.com/abramadams/dao/wiki/01 Installation**
 
 # DAO Examples:
 ```ActionScript
