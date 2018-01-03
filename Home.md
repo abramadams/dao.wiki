@@ -33,10 +33,7 @@ providing optional "onFinish" callbacks functions, transaction logging (for cust
 The second part, NORM (Norm.cfc) adds a layer of ORM type functionality, plus a whole lot more.
 
 # Installation
-## Manual
-Clone this repo and copy the "database" folder `(/database)` into your project (or into the folder you place your components)
-## CommandBox
-`box install dao`
+**https://github.com/abramadams/dao/wiki/Installation**
 
 # DAO Examples:
 ```ActionScript
